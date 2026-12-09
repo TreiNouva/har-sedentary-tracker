@@ -1,0 +1,30 @@
+{
+  "experiment": "E3_cnn_classweight",
+  "metrics": {
+    "name": "E3_cnn_classweight",
+    "arch": "cnn",
+    "lr": 0.001,
+    "batch": 64,
+    "class_weight": true,
+    "aug": false,
+    "note": "Class weight",
+    "epochs_run": 23,
+    "best_epoch": 13,
+    "params": 104780,
+    "train_time_s": 51.1,
+    "inference_ms_per_window": 22.22,
+    "model_size_mb": 1.33,
+    "val": {
+      "accuracy": 0.9514925373134329,
+      "macro_f1": 0.8707920935471222,
+      "macro_f1_basic": 0.966287377745711,
+      "macro_f1_transition": 0.7752968093485335
+    },
+    "test": {
+      "accuracy": 0.913701316895489,
+      "macro_f1": 0.8273885162293296,
+      "macro_f1_basic": 0.9331400332611232,
+      "macro_f1_transition": 0.721636999197536
+    }
+  }
+}
